@@ -550,7 +550,7 @@ See [`examples/hello-world/`](examples/hello-world/) for a complete working exam
 
 ## Requirements
 
-- **Tauri 2.0** with `"withGlobalTauri": true` in `tauri.conf.json`
+- **Tauri 2.13+** with `"withGlobalTauri": true` in `tauri.conf.json`
 - **Node.js 18+**
 - **Rust toolchain** (for Tauri mode)
 - **ffmpeg** (optional, for video stitching)
